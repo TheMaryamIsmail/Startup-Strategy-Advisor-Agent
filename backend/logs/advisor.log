@@ -1,0 +1,504 @@
+2026-11-30 23:32:27 | INFO     | strategy_advisor.rag | Indexed 18 knowledge base chunks (NumPy cosine, dim=384, gemini_embeddings=False)
+2026-11-30 23:32:27 | INFO     | strategy_advisor.rag | Indexed 18 knowledge base chunks (NumPy cosine, dim=384, gemini_embeddings=False)
+2026-11-30 23:32:27 | INFO     | strategy_advisor.graph | StrategyWorkflowManager initialized (langgraph=False)
+2026-11-30 23:32:27 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Startup Idea Validation Agent
+2026-11-30 23:32:27 | INFO     | strategy_advisor.llm | Running IdeaValidationOutput in demo mode (no active Gemini key)
+2026-11-30 23:32:27 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Startup Idea Validation Agent in 1 ms
+2026-11-30 23:32:27 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Market Research Agent
+2026-11-30 23:32:27 | INFO     | strategy_advisor.llm | Running MarketResearchOutput in demo mode (no active Gemini key)
+2026-11-30 23:32:27 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Market Research Agent in 0 ms
+2026-11-30 23:32:27 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Competitor Analysis Agent
+2026-11-30 23:32:27 | INFO     | strategy_advisor.llm | Running CompetitorAnalysisOutput in demo mode (no active Gemini key)
+2026-11-30 23:32:27 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Competitor Analysis Agent in 0 ms
+2026-11-30 23:32:27 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Business Model Agent
+2026-11-30 23:32:27 | INFO     | strategy_advisor.llm | Running BusinessModelOutput in demo mode (no active Gemini key)
+2026-11-30 23:32:27 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Business Model Agent in 0 ms
+2026-11-30 23:32:27 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Financial Planning Agent
+2026-11-30 23:32:27 | INFO     | strategy_advisor.llm | Running FinancialPlanningOutput in demo mode (no active Gemini key)
+2026-11-30 23:32:27 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Financial Planning Agent in 1 ms
+2026-11-30 23:32:27 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Investor Pitch Agent
+2026-11-30 23:32:27 | INFO     | strategy_advisor.llm | Running InvestorPitchOutput in demo mode (no active Gemini key)
+2026-11-30 23:32:27 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Investor Pitch Agent in 2 ms
+2026-11-30 23:33:02 | INFO     | strategy_advisor.rag | Indexed 18 knowledge base chunks (NumPy cosine, dim=384, gemini_embeddings=False)
+2026-11-30 23:33:02 | INFO     | strategy_advisor.rag | Indexed 18 knowledge base chunks (NumPy cosine, dim=384, gemini_embeddings=False)
+2026-11-30 23:33:02 | INFO     | strategy_advisor.graph | StrategyWorkflowManager initialized (langgraph=False)
+2026-11-30 23:33:02 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Startup Idea Validation Agent
+2026-11-30 23:33:02 | INFO     | strategy_advisor.llm | Running IdeaValidationOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:02 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Startup Idea Validation Agent in 1 ms
+2026-11-30 23:33:02 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Market Research Agent
+2026-11-30 23:33:02 | INFO     | strategy_advisor.llm | Running MarketResearchOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:02 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Market Research Agent in 1 ms
+2026-11-30 23:33:02 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Competitor Analysis Agent
+2026-11-30 23:33:02 | INFO     | strategy_advisor.llm | Running CompetitorAnalysisOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:02 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Competitor Analysis Agent in 1 ms
+2026-11-30 23:33:02 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Business Model Agent
+2026-11-30 23:33:02 | INFO     | strategy_advisor.llm | Running BusinessModelOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:02 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Business Model Agent in 1 ms
+2026-11-30 23:33:02 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Financial Planning Agent
+2026-11-30 23:33:02 | INFO     | strategy_advisor.llm | Running FinancialPlanningOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:02 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Financial Planning Agent in 1 ms
+2026-11-30 23:33:02 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Investor Pitch Agent
+2026-11-30 23:33:02 | INFO     | strategy_advisor.llm | Running InvestorPitchOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:02 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Investor Pitch Agent in 0 ms
+2026-11-30 23:33:03 | INFO     | strategy_advisor.rag | Indexed 18 knowledge base chunks (NumPy cosine, dim=384, gemini_embeddings=False)
+2026-11-30 23:33:03 | INFO     | strategy_advisor.graph | StrategyWorkflowManager initialized (langgraph=False)
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Startup Idea Validation Agent
+2026-11-30 23:33:03 | INFO     | strategy_advisor.llm | Running IdeaValidationOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Startup Idea Validation Agent in 1 ms
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Market Research Agent
+2026-11-30 23:33:03 | INFO     | strategy_advisor.llm | Running MarketResearchOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Market Research Agent in 1 ms
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Competitor Analysis Agent
+2026-11-30 23:33:03 | INFO     | strategy_advisor.llm | Running CompetitorAnalysisOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Competitor Analysis Agent in 1 ms
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Business Model Agent
+2026-11-30 23:33:03 | INFO     | strategy_advisor.llm | Running BusinessModelOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Business Model Agent in 1 ms
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Financial Planning Agent
+2026-11-30 23:33:03 | INFO     | strategy_advisor.llm | Running FinancialPlanningOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Financial Planning Agent in 1 ms
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Business Model Agent
+2026-11-30 23:33:03 | INFO     | strategy_advisor.llm | Running BusinessModelOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Business Model Agent in 1 ms
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Financial Planning Agent
+2026-11-30 23:33:03 | INFO     | strategy_advisor.llm | Running FinancialPlanningOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Financial Planning Agent in 0 ms
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Investor Pitch Agent
+2026-11-30 23:33:03 | INFO     | strategy_advisor.llm | Running InvestorPitchOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:03 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Investor Pitch Agent in 0 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.rag | Indexed 18 knowledge base chunks (NumPy cosine, dim=384, gemini_embeddings=False)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.rag | Indexed 18 knowledge base chunks (NumPy cosine, dim=384, gemini_embeddings=False)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.graph | StrategyWorkflowManager initialized (langgraph=False)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Startup Idea Validation Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running IdeaValidationOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Startup Idea Validation Agent in 1 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Market Research Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running MarketResearchOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Market Research Agent in 1 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Competitor Analysis Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running CompetitorAnalysisOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Competitor Analysis Agent in 0 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Business Model Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running BusinessModelOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Business Model Agent in 0 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Financial Planning Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running FinancialPlanningOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Financial Planning Agent in 0 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Starting Investor Pitch Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running InvestorPitchOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [sess-pdf-1] Completed Investor Pitch Agent in 0 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.rag | Indexed 18 knowledge base chunks (NumPy cosine, dim=384, gemini_embeddings=False)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.graph | StrategyWorkflowManager initialized (langgraph=False)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Startup Idea Validation Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running IdeaValidationOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Startup Idea Validation Agent in 0 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Market Research Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running MarketResearchOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Market Research Agent in 0 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Competitor Analysis Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running CompetitorAnalysisOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Competitor Analysis Agent in 0 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Business Model Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running BusinessModelOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Business Model Agent in 0 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Financial Planning Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running FinancialPlanningOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Financial Planning Agent in 1 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Business Model Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running BusinessModelOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Business Model Agent in 1 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Financial Planning Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running FinancialPlanningOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Financial Planning Agent in 1 ms
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Starting Investor Pitch Agent
+2026-11-30 23:33:31 | INFO     | strategy_advisor.llm | Running InvestorPitchOutput in demo mode (no active Gemini key)
+2026-11-30 23:33:31 | INFO     | strategy_advisor.nodes | [graph-hitl-1] Completed Investor Pitch Agent in 1 ms
+2026-11-30 23:33:52 | INFO     | strategy_advisor | Starting AI Startup Strategy Advisor (env=development)
+2026-11-30 23:33:52 | INFO     | strategy_advisor.rag | Indexed 18 knowledge base chunks (NumPy cosine, dim=384, gemini_embeddings=False)
+2026-11-30 23:33:52 | INFO     | strategy_advisor.graph | StrategyWorkflowManager initialized (langgraph=False)
+2026-11-30 23:33:52 | INFO     | strategy_advisor | Backend initialized in 'demo' mode
+2026-12-01 10:34:29 | INFO     | strategy_advisor | Starting AI Startup Strategy Advisor (env=development)
+2026-12-01 10:34:31 | INFO     | strategy_advisor.llm | Initialized Gemini ChatModel (gemini-3.8-flash)
+2026-12-01 10:34:33 | WARNING  | strategy_advisor.rag | Gemini embeddings failed, falling back to local FAISS embeddings: Error embedding content (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-12-01 10:34:33 | INFO     | strategy_advisor.rag | Indexed 18 knowledge base chunks (FAISS, dim=384, gemini_embeddings=False)
+2026-12-01 10:34:33 | INFO     | strategy_advisor.graph | StrategyWorkflowManager initialized (langgraph=True)
+2026-12-01 10:34:33 | INFO     | strategy_advisor | Backend initialized in 'gemini' mode
+2026-12-01 10:38:57 | INFO     | strategy_advisor.nodes | [422003cd-80c] Starting Startup Idea Validation Agent
+2026-12-01 10:39:04 | ERROR    | strategy_advisor.llm | Gemini structured invocation failed for IdeaValidationOutput: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Traceback (most recent call last):
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 4390, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\models.py", line 6204, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\models.py", line 6045, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\models.py", line 4573, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\_api_client.py", line 2374, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\_api_client.py", line 2148, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\_api_client.py", line 2127, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\errors.py", line 218, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\services\llm.py", line 92, in invoke_structured
+    result = structured_llm.invoke([("system", system_prompt), ("human", user_prompt)])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 3479, in invoke
+    input_ = context.run(step.invoke, input_, config, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6007, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3765, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 540, in invoke
+    self.generate_prompt(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1941, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1748, in generate
+    self._generate_with_cache(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2090, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 4396, in _generate
+    _handle_server_error(e)
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 400, in _handle_server_error
+    raise GoogleAPIError(
+langchain_google_genai.chat_models.GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-01 10:39:04 | ERROR    | strategy_advisor.nodes | [422003cd-80c] Startup Idea Validation Agent failed: Gemini agent call failed for IdeaValidationOutput: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-01 10:39:04 | ERROR    | strategy_advisor.api | [422003cd-80c] Streaming workflow failed: Gemini agent call failed for IdeaValidationOutput: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Traceback (most recent call last):
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 4390, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\models.py", line 6204, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\models.py", line 6045, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\models.py", line 4573, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\_api_client.py", line 2374, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\_api_client.py", line 2148, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\_api_client.py", line 2127, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\errors.py", line 218, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\services\llm.py", line 92, in invoke_structured
+    result = structured_llm.invoke([("system", system_prompt), ("human", user_prompt)])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 3479, in invoke
+    input_ = context.run(step.invoke, input_, config, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6007, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3765, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 540, in invoke
+    self.generate_prompt(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1941, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1748, in generate
+    self._generate_with_cache(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2090, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 4396, in _generate
+    _handle_server_error(e)
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 400, in _handle_server_error
+    raise GoogleAPIError(
+langchain_google_genai.chat_models.GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\api\routes.py", line 97, in event_stream
+    for node_name, values, interrupted in state.workflow.stream_initial(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\agents\graph.py", line 208, in stream_initial
+    for update in self.graph.stream(initial_state, config=config, stream_mode="updates"):
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\agents\nodes.py", line 97, in idea_validation_node
+    return self._run_step(
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\agents\nodes.py", line 52, in _run_step
+    output = self.llm.invoke_structured(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\services\llm.py", line 105, in invoke_structured
+    raise RuntimeError(f"Gemini agent call failed for {schema_cls.__name__}: {exc}") from exc
+RuntimeError: Gemini agent call failed for IdeaValidationOutput: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+During task with name 'idea_validation' and id '9a14fddc-fca5-b126-4622-b71354489c2d'
+2026-12-01 10:39:48 | INFO     | strategy_advisor.nodes | [9e304a47-bb3] Starting Startup Idea Validation Agent
+2026-12-01 10:57:14 | INFO     | strategy_advisor.nodes | [2a494fc2-a26] Starting Startup Idea Validation Agent
+2026-12-01 10:57:20 | ERROR    | strategy_advisor.llm | Gemini structured invocation failed for IdeaValidationOutput: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Traceback (most recent call last):
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 4390, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\models.py", line 6204, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\models.py", line 6045, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\models.py", line 4573, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\_api_client.py", line 2374, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\_api_client.py", line 2148, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\_api_client.py", line 2127, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\errors.py", line 218, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\services\llm.py", line 92, in invoke_structured
+    result = structured_llm.invoke([("system", system_prompt), ("human", user_prompt)])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 3479, in invoke
+    input_ = context.run(step.invoke, input_, config, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6007, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3765, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 540, in invoke
+    self.generate_prompt(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1941, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1748, in generate
+    self._generate_with_cache(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2090, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 4396, in _generate
+    _handle_server_error(e)
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 400, in _handle_server_error
+    raise GoogleAPIError(
+langchain_google_genai.chat_models.GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-01 10:57:20 | ERROR    | strategy_advisor.nodes | [2a494fc2-a26] Startup Idea Validation Agent failed: Gemini agent call failed for IdeaValidationOutput: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-01 10:57:20 | ERROR    | strategy_advisor.api | [2a494fc2-a26] Streaming workflow failed: Gemini agent call failed for IdeaValidationOutput: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Traceback (most recent call last):
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 4390, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\models.py", line 6204, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\models.py", line 6045, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\models.py", line 4573, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\_api_client.py", line 2374, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\_api_client.py", line 2148, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\_api_client.py", line 2127, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\google\genai\errors.py", line 218, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\services\llm.py", line 92, in invoke_structured
+    result = structured_llm.invoke([("system", system_prompt), ("human", user_prompt)])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 3479, in invoke
+    input_ = context.run(step.invoke, input_, config, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6007, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3765, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 540, in invoke
+    self.generate_prompt(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1941, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1748, in generate
+    self._generate_with_cache(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2090, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 4396, in _generate
+    _handle_server_error(e)
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 400, in _handle_server_error
+    raise GoogleAPIError(
+langchain_google_genai.chat_models.GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\api\routes.py", line 97, in event_stream
+    for node_name, values, interrupted in state.workflow.stream_initial(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\agents\graph.py", line 208, in stream_initial
+    for update in self.graph.stream(initial_state, config=config, stream_mode="updates"):
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\agents\nodes.py", line 97, in idea_validation_node
+    return self._run_step(
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\agents\nodes.py", line 52, in _run_step
+    output = self.llm.invoke_structured(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\CS\Desktop\ai-startup-strategy-advisor\backend\app\services\llm.py", line 105, in invoke_structured
+    raise RuntimeError(f"Gemini agent call failed for {schema_cls.__name__}: {exc}") from exc
+RuntimeError: Gemini agent call failed for IdeaValidationOutput: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+During task with name 'idea_validation' and id '0d22bb2a-6b1a-a48c-2c02-ff69663c814b'
